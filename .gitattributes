@@ -1,0 +1,11 @@
+# Same line endings on macOS, Linux and Windows: otherwise every file "changes" and the hooks break
+* text=auto eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.png binary
+*.jpg binary
+*.pdf binary
+*.h5 binary
+*.npy binary
+*.npz binary
+*.root binary

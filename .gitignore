@@ -1,0 +1,37 @@
+# Personal Claude Code files (each team member has their own)
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data: only data/README.md and small samples in data/sample/ are tracked
+data/*
+!data/README.md
+!data/sample/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+
+# Misc
+*.log
+tmp/
